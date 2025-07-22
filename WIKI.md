@@ -32,7 +32,7 @@ HTML, CSS, JavaScript, Sass 기반의 오픈마켓 서비스 개발을 위한 �
 - 변수, 믹스인, 함수는 `kebab-case` 사용 (`$primary-color`)
 - 클래스는 BEM 네이밍 (`.block__element--modifier`)
 - Nesting은 2단계까지만 허용
-- 공통 스타일은 `variables.scss`, `mixins.scss` 등으로 분리
+- 공통 스타일은 `_variables.scss`, `_mixins.scss` 등으로 분리
 ``` scss
 .button {
     &--primary {
@@ -62,7 +62,7 @@ const fetchProducts = async () => {
     │   ├── base/            // reset, typography 등
     │   ├── components/      // 공통 UI 컴포넌트
     │   ├── layout/          // 레이아웃 (header, footer 등)
-    │   └── utils/           // variables, mixins 등
+    │   └── utils/           // _variables, _mixins 등
     ├── 📁 components/       // JavaScript UI 컴포넌트
     ├── 📁 pages/            // 각 페이지별 JS/HTML
     ├── 📁 services/         // API 호출 모듈
