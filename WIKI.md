@@ -59,7 +59,7 @@ const fetchProducts = async () => {
 📁 src/
     ├── 📁 assets/           // 이미지, 아이콘, 폰트 등
     ├── 📁 styles/           // Sass 스타일 관련
-    │   ├── base/            // reset, typography 등
+    │   ├── base/            // 초기 세팅, 글꼴, 리셋 스타일 등
     │   ├── components/      // 공통 UI 컴포넌트
     │   ├── layout/          // 레이아웃 (header, footer 등)
     │   └── utils/           // _variables, _mixins 등
